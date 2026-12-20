@@ -2,10 +2,8 @@
 
 [![tests](https://github.com/otnielxs/qe-workflow-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/otnielxs/qe-workflow-tools/actions/workflows/tests.yml)
 
-Python tools for Quantum ESPRESSO (QE) workflows: parse `pw.x`
-outputs, read band structure and DOS data, plots, convergency and band gap analysis.
-
-
+Python tools for Quantum ESPRESSO (QE) workflows: parse `pw.x` outputs, read band structure and DOS data, plots, convergence analysis, and band gap analysis.
+Dependencies are kept minimal (`numpy`, `matplotlib`).
 
 ## Features
 
